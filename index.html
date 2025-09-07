@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="logo.png" type="image/png">
+  <title>Adams Light Vehicles — متجر الدراجات</title>
+  <<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="متجر Adams Light Vehicles لبيع الدراجات النارية —   عرض المنتجات، تواصل مباشر" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">
+      <div class="logo">
+        <img src="logo.png" alt="Adams Light Vehicles" class="logo">
+      </div>
+      <div>
+        <h1>Adams Light Vehicles</h1>
+        <p>دراجات نارية — جودة وقوة —  </p>
+      </div>
+    </div>
+    <div class="topbar-contact">
+      <div class="contact-info">
+        <div class="contact-label">تواصل معنا</div>
+        <div class="contact-phone">01022669702</div>
+      </div>
+      <button class="btn btn-primary" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">تصفح المنتجات</button>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Adams Light Vehicles — قوة، تصميم، وأداء</h2>
+        <p>دراجات نارية عالية الأداء مع مواصفات متقدمة وتصميم عصري. اختر دراجتك الآن.</p>
+        <div class="cta-row">
+          <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">تواصل الآن</button>
+          <button class="btn btn-secondary" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">شاهد كل المنتجات</button>
+        </div>
+        <div class="maintenance-info">قطع الغيار والصيانة: <strong>01011491910</strong></div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-card">
+          <img src="https://cdn.discordapp.com/attachments/1276148645686673460/1414052001305727026/wAAAAASUVORK5CYII.png?ex=68be2a0c&is=68bcd88c&hm=01bf502342b8883f00e63bec03e4099b7bc27197ea3c434d26359055cf058ca8&" alt="Adams Light Vehicles" class="hero-image" />
+          <div class="hero-card-content">
+            <div>
+              <div class="hero-card-title">Adams Light Vehicles</div>
+              <div class="hero-card-subtitle">مواصفات مميزة وحماية كاملة</div>
+            </div>
+            <div class="badge-container">
+              <div class="badge">Adams Light</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section">
+      <h3 class="section-title">المنتجات</h3>
+      <div class="grid">
+        <!-- Matador -->
+        <article class="card">
+          <div class="card-image-container">
+            <img src="https://cdn.discordapp.com/attachments/1276148645686673460/1414045622771781662/523258150_1148158604015901_7939776686909155989_n.png?ex=68be241c&is=68bcd29c&hm=1976361032779c753693a114933667d66d3bedbea00a235b338bda2cccb01047&" alt="Matador" loading="lazy" data-name="Matador" data-image="https://cdn.discordapp.com/attachments/1276148645686673460/1414045622771781662/523258150_1148158604015901_7939776686909155989_n.png?ex=68be241c&is=68bcd29c&hm=1976361032779c753693a114933667d66d3bedbea00a235b338bda2cccb01047&" class="card-image" />
+          </div>
+          <div class="card-header">
+            <h4 class="card-title">Matador</h4>
+            <div class="badge">200cc</div>
+          </div>
+          <div class="specs">
+            -Matador
+            موتور 200cc تبريد هواء – إنجكشن… قوة سحب واستجابة سريعة <br>
+            شاشة ديچيتال تعرضلك كل التفاصيل بوضوح!
+            ريموت وبصمة وإنذار = حماية على أعلى مستوى 
+            شاحن USB  مفيش حاجة توقفك!
+            فرامل ديسك أمامي وخلفي بنظام CBS للثبات في 
+            بتصميم عصري وإضاءة LED تديك شكل مميز بالنهار والليل
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-primary" onclick="openModal(this.closest('.card'))">تفاصيل</button>
+            <button class="btn btn-secondary" onclick="contactNow()">تواصل الآن</button>
+          </div>
+        </article>
+
+        <!-- Z400 -->
+        <article class="card">
+          <div class="card-image-container">
+            <img src="https://cdn.discordapp.com/attachments/1276148645686673460/1414046115472609320/508739881_1118338240331271_8596772106116683175_n.png?ex=68be2491&is=68bcd311&hm=7c783755ae86c3648d853e13cb878019ce7c94e610b0f43d6ea6077ea7dcb30d&" alt="Z400" loading="lazy" data-name="Z400" data-image="https://cdn.discordapp.com/attachments/1276148645686673460/1414046115472609320/508739881_1118338240331271_8596772106116683175_n.png?ex=68be2491&is=68bcd311&hm=7c783755ae86c3648d853e13cb878019ce7c94e610b0f43d6ea6077ea7dcb30d&" class="card-image" />
+          </div>
+          <div class="card-header">
+            <h4 class="card-title">Z400</h4>
+            <div class="badge">400cc</div>
+          </div>
+          <div class="specs">
+            محرك 400cc – 2 سلندر تبريد مياه، 6 سرعات، نظام EFI إنجكشن، فرامل أمامية مزدوجة + خلفية باكم، إضاءة LED.
+            سرعة قصوى: 160 كم/س. كاوتش خلفي 150 وأمامي 110.
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-primary" onclick="openModal(this.closest('.card'))">تفاصيل</button>
+            <button class="btn btn-secondary" onclick="contactNow()">تواصل الآن</button>
+          </div>
+        </article>
+        
+        <!-- تايواني -->
+        <article class="card">
+          <div class="card-image-container">
+            <img src="https://cdn.discordapp.com/attachments/1276148645686673460/1414048529848074413/499871346_1093777352787360_8350155800358154532_n.png?ex=68be26d1&is=68bcd551&hm=b8b67d1722ccb472c6a14ae02893f160b75e18caeda47f0c97ad42b5a553f8ee&" alt="تايواني" loading="lazy" data-name="تايواني" data-image="https://cdn.discordapp.com/attachments/1276148645686673460/1414048529848074413/499871346_1093777352787360_8350155800358154532_n.png?ex=68be26d1&is=68bcd551&hm=b8b67d1722ccb472c6a14ae02893f160b75e18caeda47f0c97ad42b5a553f8ee&" class="card-image" />
+          </div>
+          <div class="card-header">
+            <h4 class="card-title">سلندر تايواني</h4>
+            <div class="badge">250cc</div>
+          </div>
+          <div class="specs">
+           موتور 250cc تبريد زيت – 1 سلندر (صناعة تايواني)
+عداد ديچيتال + شاحن USB
+تانك بنزين سعة 20 لتر للرحلات الطويلة
+فرامل باكم خلفي + 2 باكم أمامي
+جنوط 17" ومساعدين أمامية مقلوبة لراحة وقيادة ممتازة
+مساعد خلفي بنظام تعليق ثلاثي
+كاوتش خلفي عريض 150 مم / أمامي 110 مم
+السرعة القصوى: 140 كم/س
+متوفر بالألوان: أسود × أحمر – أحمر × أسود
+ضمان 6 شهور أو 6000 كم
+شحن متاح لأي مكان في الجمهورية
+جميع قطع الغيار متوفرة
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-primary" onclick="openModal(this.closest('.card'))">تفاصيل</button>
+            <button class="btn btn-secondary" onclick="contactNow()">تواصل الآن</button>
+          </div>
+        </article>
+
+        <!-- Third product (general specs provided) -->
+        <article class="card">
+          <div class="card-image-container">
+            <img src="https://cdn.discordapp.com/attachments/1276148645686673460/1414046638749651054/497464908_1091503356348093_6358570868982395482_n.png?ex=68be250e&is=68bcd38e&hm=29311877092b9f97fd4368f189b20743a2d975023f93cb9aee56a25434b939c7&" alt="400cc Twin" loading="lazy" data-name="400cc Twin" data-image="https://cdn.discordapp.com/attachments/1276148645686673460/1414046638749651054/497464908_1091503356348093_6358570868982395482_n.png?ex=68be250e&is=68bcd38e&hm=29311877092b9f97fd4368f189b20743a2d975023f93cb9aee56a25434b939c7&" class="card-image" />
+          </div>
+          <div class="card-header">
+            <h4 class="card-title"> سلندر - </h4>
+            <div class="badge">400cc</div>
+          </div>
+          <div class="specs">
+            نظام EFI - 4 صباب - 6 سرعات. عداد ديجيتال - تانك 18 لتر. جنوط ألمنيوم 17 إنش. مساعد خلفي ثلاثي.
+            سرعة قصوى: 160 كم/س. فوانيس وإشارات LED. الأبعاد: 2080 × 740 × 1100 مم.
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-primary" onclick="openModal(this.closest('.card'))">تفاصيل</button>
+            <button class="btn btn-secondary" onclick="contactNow()">تواصل الآن</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Modal -->
+    <div id="modalBg" class="modal-bg" onclick="closeModal(event)">
+      <div class="modal" role="dialog" aria-modal="true" onclick="event.stopPropagation()">
+        <div class="modal-header">
+          <strong id="modalTitle" class="modal-title">تفاصيل المنتج</strong>
+          <div class="modal-actions">
+            <button class="btn btn-secondary copy-btn" onclick="copySpec()">نسخ المواصفات</button>
+            <button class="close-btn" onclick="closeModal()">
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+        <div class="modal-grid">
+          <img id="modalImg" src="" alt="" class="modal-image">
+          <div class="info">
+            <p id="modalSpecs" class="modal-specs"></p>
+            <div class="modal-cta">
+              <button class="btn btn-primary" onclick="contactNow()">تواصل عبر الهاتف</button>
+              <button class="btn btn-secondary" onclick="window.open('https://wa.me/201022669702?text=أريد الاستفسار عن المنتج', '_blank')">تواصل عبر واتساب</button>
+            </div>
+            <div class="modal-maintenance">قطع الغيار والصيانة: <strong>01011491910</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="contact" class="section">
+      <div class="contact">
+        <div class="contact-info-main">
+          <div class="contact-title">تواصل معنا</div>
+          <div class="contact-detail">للاستفسار والحجز: <strong>01022669702</strong></div>
+          <div class="contact-maintenance">قطع الغيار والصيانة: <strong>01011491910</strong></div>
+        </div>
+        <div class="contact-actions">
+          <button class="btn btn-primary" onclick="copyPhone('01022669702')">انسخ رقم</button>
+          <a class="btn btn-secondary" href="tel:01022669702">اتصل الآن</a>
+          <a class="btn btn-secondary" href="https://wa.me/201022669702" target="_blank">واتساب</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div>© <strong>Adams Light Vehicles</strong> — جميع الحقوق محفوظة</div>
+      <div>-<strong> الحرفية الاولي, المنطقة الصناعية، بدر، محافظة القاهرة‬ 4954111, Badr, Egypt </strong></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
